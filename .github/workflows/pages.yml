@@ -7,24 +7,30 @@ on:
       - web/**
       - api/v1/ai-consumer/**
       - api/v1/ai-economics/**
+      - api/v1/financial-statements/**
       - research/data/ai-economics/**
+      - research/financial-statements/**
       - research/collect_openai_signals.py
       - research/update_ai_consumer.py
       - research/validate_ai_consumer.py
       - research/update_ai_economics.py
       - research/validate_ai_economics.py
+      - research/build_fin_exhibits.py
       - .github/workflows/pages.yml
   pull_request:
     paths:
       - web/**
       - api/v1/ai-consumer/**
       - api/v1/ai-economics/**
+      - api/v1/financial-statements/**
       - research/data/ai-economics/**
+      - research/financial-statements/**
       - research/collect_openai_signals.py
       - research/update_ai_consumer.py
       - research/validate_ai_consumer.py
       - research/update_ai_economics.py
       - research/validate_ai_economics.py
+      - research/build_fin_exhibits.py
       - .github/workflows/pages.yml
   workflow_dispatch:
   workflow_run:
@@ -63,12 +69,20 @@ jobs:
             --output /tmp/pages-ai-economics \
             --previous-root api/v1/ai-economics
           python research/validate_ai_economics.py /tmp/pages-ai-economics
+      - name: Build zero-token financial statement exhibits
+        run: |
+          rm -rf /tmp/pages-fin-statements
+          python research/build_fin_exhibits.py \
+            --input research/financial-statements \
+            --output /tmp/pages-fin-statements \
+            --strict
       - name: Build Pages artifact from canonical projections
         run: |
           mkdir -p web/api/v1
-          rm -rf web/api/v1/ai-consumer web/api/v1/ai-economics
+          rm -rf web/api/v1/ai-consumer web/api/v1/ai-economics web/api/v1/financial-statements
           cp -R /tmp/pages-ai-consumer web/api/v1/ai-consumer
           cp -R /tmp/pages-ai-economics web/api/v1/ai-economics
+          cp -R /tmp/pages-fin-statements web/api/v1/financial-statements
           python - <<'PY'
           import json, os
           from pathlib import Path
@@ -78,17 +92,37 @@ jobs:
           economics=json.loads(Path('web/api/v1/ai-economics/index.json').read_text())
           latest=json.loads(Path('web/api/v1/ai-economics/latest.json').read_text())
           comparables=json.loads(Path('web/api/v1/ai-economics/comparables.json').read_text())
+          fin_idx=json.loads(Path('web/api/v1/financial-statements/index.json').read_text())
           assert changes['status'] in {'verified_change','no_verified_change'}
           assert max(row['published_at'] for row in features['events']) >= '2026-08-20'
           assert economics['observation_count'] >= 36
           assert any(row['provider']=='OpenAI' for row in latest['records'])
           assert any(row['entity']=='Microsoft' for row in comparables['records'])
+          assert fin_idx['statement_count'] >= 2
+          assert any(row['id']=='anthropic-424b4-2026' for row in fin_idx['statements'])
+          assert any(row['id']=='anthropic-s1-2026' for row in fin_idx['statements'])
+          for s in fin_idx['statements']:
+              doc=json.loads(Path('web/api/v1/financial-statements', s['path']).read_text())
+              for ex_id in ('exhibit1','exhibit2','exhibit3'):
+                  assert doc['exhibits'][ex_id]['status']=='ok', (s['id'], ex_id, doc['exhibits'][ex_id])
           html=Path('web/index.html').read_text()
           econ=Path('web/economics.html').read_text()
+          stmts=Path('web/statements.html').read_text()
           assert 'api/v1/ai-consumer/changes.json' in html
           assert 'LATEST VERIFIED CAPABILITY' in html
           assert 'api/v1/ai-economics' in econ
           assert 'Reported / estimated' in econ
+          assert 'AI Economics' in econ
+          assert 'api/v1/financial-statements' in stmts
+          assert 'vendor/plotly.min.js' in stmts
+          assert 'Financial Statements' in stmts
+          assert 'vendor/plotly.min.js' in econ
+          assert Path('web/vendor/plotly.min.js').is_file()
+          assert Path('web/vendor/plotly.LICENSE').is_file()
+          for asset in (Path('web/design-tokens.css'), Path('web/styles.css'), Path('web/index.html'), Path('web/economics.html'), Path('web/statements.html')):
+              low=asset.read_text().lower()
+              for banned in ('#17233f', '#0b0f17', '#111827', '#1e293b', '#2563eb', '#60a5fa', '#7dd3fc', '#667085'):
+                  assert banned not in low, (asset, banned)
           PY
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
         if: github.event_name != 'pull_request'
@@ -122,16 +156,27 @@ jobs:
                   with urlopen(urljoin(base,'api/v1/ai-consumer/index.json'),timeout=10) as r: consumer=json.load(r)
                   with urlopen(urljoin(base,'api/v1/ai-economics/index.json'),timeout=10) as r: economics=json.load(r)
                   with urlopen(urljoin(base,'api/v1/ai-economics/latest.json'),timeout=10) as r: latest=json.load(r)
+                  with urlopen(urljoin(base,'api/v1/financial-statements/index.json'),timeout=10) as r: fin_idx=json.load(r)
+                  with urlopen(urljoin(base,'api/v1/financial-statements/anthropic-424b4-2026.json'),timeout=10) as r: fin_424=json.load(r)
                   with urlopen(urljoin(base,'economics.html'),timeout=10) as r: econ_html=r.read().decode()
+                  with urlopen(urljoin(base,'statements.html'),timeout=10) as r: stmts_html=r.read().decode()
+                  with urlopen(urljoin(base,'vendor/plotly.min.js'),timeout=10) as r: plotly_js=r.read().decode()
                   with urlopen(base,timeout=10) as r: html=r.read().decode()
                   assert dep['source_commit']==expected, dep
                   assert consumer['schema_version']==2
                   assert economics['schema_version']==1 and economics['observation_count']>=36
                   assert any(row['provider']=='OpenAI' for row in latest['records'])
+                  assert fin_idx['statement_count']>=2
+                  assert fin_424['exhibits']['exhibit1']['status']=='ok'
+                  assert fin_424['exhibits']['exhibit2']['status']=='ok'
+                  assert fin_424['exhibits']['exhibit3']['status']=='ok'
                   assert 'LATEST VERIFIED CAPABILITY' in html
                   assert 'Reported / estimated' in econ_html
                   assert 'AI Economics' in econ_html
-                  print({'page_url':base,'source_commit':expected,'economics_observations':economics['observation_count']})
+                  assert 'Financial Statements' in stmts_html
+                  assert 'api/v1/financial-statements' in stmts_html
+                  assert 'Plotly' in plotly_js
+                  print({'page_url':base,'source_commit':expected,'economics_observations':economics['observation_count'],'statements':fin_idx['statement_count']})
                   break
               except Exception as exc:
                   last=exc; time.sleep(2)

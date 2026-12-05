@@ -1,0 +1,34 @@
+/* Derived from KAFKA2306/design (tokens/foundation.tokens.json, "paper" light-mode palette). */
+:root,
+[data-theme="paper"] {
+  color-scheme: light;
+  --k-dimension-app-bar: 44px;
+  --k-dimension-control-height: 32px;
+  --k-dimension-radius: 2px;
+  --k-dimension-sidebar: 192px;
+  --k-dimension-sidebar-collapsed: 48px;
+  --k-dimension-space1: 4px;
+  --k-dimension-space2: 8px;
+  --k-dimension-space3: 12px;
+  --k-dimension-space4: 16px;
+  --k-dimension-table-row: 30px;
+  --k-dimension-touch-target: 44px;
+  --k-font-family-mono: "Roboto Mono", SFMono-Regular, Consolas, monospace;
+  --k-font-family-sans: Inter, "Noto Sans JP", system-ui, sans-serif;
+  --k-font-size-body: 14px;
+  --k-font-size-small: 12px;
+  --k-font-size-title: 20px;
+  --k-number-motion-fast-ms: 120;
+  --k-number-shadow-opacity: 0;
+  --k-color-canvas: #F7F5EF;
+  --k-color-surface: #FFFFFF;
+  --k-color-foreground: #252321;
+  --k-color-muted-foreground: #57534E;
+  --k-color-border: #C9C4B9;
+  --k-color-primary: #9A401E;
+  --k-color-accent: #E7D5AF;
+  --k-color-success: #257349;
+  --k-color-warning: #8B5912;
+  --k-color-danger: #B42318;
+  --k-color-focus: #9A401E;
+}

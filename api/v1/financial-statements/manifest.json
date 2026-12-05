@@ -1,0 +1,34 @@
+{
+  "builder_version": "1.0.0",
+  "documents": [
+    {
+      "builder_version": "1.0.0",
+      "exhibit_statuses": {
+        "exhibit1": "ok",
+        "exhibit2": "ok",
+        "exhibit3": "ok"
+      },
+      "id": "anthropic-424b4-2026",
+      "output_sha256": "4fda57356c4cb1e3fb46a40e3cb460677da13d7661354ddca119e396636ee4d2",
+      "path": "anthropic-424b4-2026.json",
+      "source_file": "anthropic-424b4-2026.md",
+      "source_sha256": "247879ad97268eebd976f14827a3d0f91d2cd58a701e95e8c3245dba01deb9d6",
+      "source_size": 3764
+    },
+    {
+      "builder_version": "1.0.0",
+      "exhibit_statuses": {
+        "exhibit1": "ok",
+        "exhibit2": "ok",
+        "exhibit3": "ok"
+      },
+      "id": "anthropic-s1-2026",
+      "output_sha256": "ef68f8d2f451a1aa9ab31781019676e7c3a0a92d3aef6c4f0a9d75c76ab62fd6",
+      "path": "anthropic-s1-2026.json",
+      "source_file": "anthropic-s1-2026.md",
+      "source_sha256": "e99ec47759372f2e0a526514dd25c17c4417c583118312e56c130862670a6f47",
+      "source_size": 3652
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja" data-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Primary-source financial statements and zero-token Exhibit 1-3 bridges (PL, Balance Sheet, Cash Flow).">
+<link rel="icon" href="data:,">
+<title>Financial Statements — Primary Filing Exhibits</title>
+<link rel="stylesheet" href="design-tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="k-skip-link" href="#main">本文へ移動</a>
+<header class="k-site-header">
+  <div class="k-wrap k-site-header-inner">
+    <a class="k-brand" href="./">finAnalist <span class="k-brand-tag">primary evidence</span></a>
+    <nav class="k-nav" aria-label="Primary">
+      <a href="./">Consumer AI</a>
+      <a href="economics.html">AI Economics</a>
+      <a href="statements.html" aria-current="page">Financial Statements</a>
+      <a href="https://github.com/KAFKA2306/finAnalist" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="k-wrap">
+  <section class="k-hero">
+    <div class="k-eyebrow">PRIMARY-SOURCE FINANCIAL STATEMENTS · ZERO-TOKEN EXHIBITS</div>
+    <h1>Financial Statements</h1>
+    <p class="k-lead">SEC一次提出書類（Form 424B4・Form S-1）に基づく連結財務3表と、表の役割タグから確定的に生成したExhibit 1–3。各提出書類の対象期間・会計区分を混在させず、ARRや第三者推定とは切り分けて表示します。</p>
+    <div id="doc-switcher" class="k-toolbar" role="tablist" aria-label="提出書類の切替"></div>
+    <div id="page-state" class="k-notice" data-state="loading" role="status" aria-live="polite">
+      <strong>読み込み中…</strong>
+      <p>財務諸表データ（api/v1/financial-statements）を取得しています。</p>
+    </div>
+  </section>
+
+  <section id="meta-section" class="k-section" hidden>
+    <div id="doc-meta" class="k-meta-strip"></div>
+    <div id="headline-metrics" class="k-grid k-grid-4"></div>
+    <div id="doc-summary" class="k-card k-summary-prose"></div>
+  </section>
+
+  <section id="section-pl" class="k-section" hidden>
+    <div class="k-section-header">
+      <h2 id="pl-heading">損益計算書（PL）</h2>
+      <span id="pl-unit" class="k-asof"></span>
+    </div>
+    <div class="k-statement-grid">
+      <div id="pl-table-wrap" class="k-table-region"></div>
+      <figure id="exhibit1-card" class="k-chart-frame"></figure>
+    </div>
+    <div id="pl-source" class="k-source-line"></div>
+  </section>
+
+  <section id="section-bs" class="k-section" hidden>
+    <div class="k-section-header">
+      <h2 id="bs-heading">貸借対照表（BS）</h2>
+      <span id="bs-unit" class="k-asof"></span>
+    </div>
+    <div class="k-statement-grid">
+      <div id="bs-table-wrap" class="k-table-region"></div>
+      <figure id="exhibit2-card" class="k-chart-frame"></figure>
+    </div>
+    <div id="bs-source" class="k-source-line"></div>
+  </section>
+
+  <section id="section-cf" class="k-section" hidden>
+    <div class="k-section-header">
+      <h2 id="cf-heading">キャッシュフロー計算書（CF）</h2>
+      <span id="cf-unit" class="k-asof"></span>
+    </div>
+    <div class="k-statement-grid">
+      <div id="cf-table-wrap" class="k-table-region"></div>
+      <figure id="exhibit3-card" class="k-chart-frame"></figure>
+    </div>
+    <div id="cf-source" class="k-source-line"></div>
+  </section>
+</main>
+
+<footer class="k-site-footer">
+  <div class="k-wrap">
+    Canonical API: <a href="api/v1/financial-statements/index.json">api/v1/financial-statements/index.json</a> · 表内の役割（<code>fin:role</code>）のみからLLM消費0トークンで図表を生成。不整合時は図表のみ停止し、表と原因を表示します。
+  </div>
+</footer>
+
+<script src="vendor/plotly.min.js"></script>
+<script type="module" src="statements.js"></script>
+</body>
+</html>
