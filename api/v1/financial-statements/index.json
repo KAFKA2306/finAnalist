@@ -1,0 +1,47 @@
+{
+  "builder_version": "1.0.0",
+  "schema_version": 1,
+  "statement_count": 2,
+  "statements": [
+    {
+      "accounting_standard": "US GAAP",
+      "company": "Anthropic, PBC",
+      "consolidation_scope": "連結",
+      "currency": "USD",
+      "exhibit_statuses": {
+        "exhibit1": "ok",
+        "exhibit2": "ok",
+        "exhibit3": "ok"
+      },
+      "id": "anthropic-424b4-2026",
+      "path": "anthropic-424b4-2026.json",
+      "period_label": "2026年Q3累計",
+      "source_file": "anthropic-424b4-2026.md",
+      "source_sha256": "247879ad97268eebd976f14827a3d0f91d2cd58a701e95e8c3245dba01deb9d6",
+      "title": "Anthropic, PBC — 財務3表（Form 424B4・2026年Q3累計）",
+      "unaudited": true,
+      "unit": "USD M",
+      "unit_label": "百万ドル（USD M、四捨五入）"
+    },
+    {
+      "accounting_standard": "US GAAP",
+      "company": "Anthropic, PBC",
+      "consolidation_scope": "連結",
+      "currency": "USD",
+      "exhibit_statuses": {
+        "exhibit1": "ok",
+        "exhibit2": "ok",
+        "exhibit3": "ok"
+      },
+      "id": "anthropic-s1-2026",
+      "path": "anthropic-s1-2026.json",
+      "period_label": "2026年H1",
+      "source_file": "anthropic-s1-2026.md",
+      "source_sha256": "e99ec47759372f2e0a526514dd25c17c4417c583118312e56c130862670a6f47",
+      "title": "Anthropic, PBC — 財務3表（Form S-1・2026年H1）",
+      "unaudited": true,
+      "unit": "USD M",
+      "unit_label": "百万ドル（USD M、四捨五入）"
+    }
+  ]
+}

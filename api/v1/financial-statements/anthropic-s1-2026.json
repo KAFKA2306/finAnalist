@@ -1,0 +1,722 @@
+{
+  "exhibits": {
+    "exhibit1": {
+      "bars": [
+        {
+          "delta": 16286,
+          "end": 16286,
+          "key": "opening",
+          "kind": "total",
+          "label": "2026-01-01〜06-30 売上高",
+          "short_label": "売上高",
+          "start": 0
+        },
+        {
+          "comparison": -3298,
+          "current": -16979,
+          "delta": -16979,
+          "end": -693,
+          "key": "step_0",
+          "kind": "negative",
+          "label": "営業費用",
+          "short_label": "営業費用",
+          "start": 16286
+        },
+        {
+          "comparison": -10942,
+          "current": -72388,
+          "delta": -72388,
+          "end": -73081,
+          "key": "step_1",
+          "kind": "negative",
+          "label": "金融商品公正価値変動損益",
+          "short_label": "金融商品公正価値変動損益",
+          "start": -693
+        },
+        {
+          "comparison": 0,
+          "current": -8757,
+          "delta": -8757,
+          "end": -81838,
+          "key": "step_2",
+          "kind": "negative",
+          "label": "その他損益（純額）",
+          "short_label": "その他損益（純額）",
+          "start": -73081
+        },
+        {
+          "delta": 1090,
+          "end": -80748,
+          "key": "difference",
+          "kind": "difference",
+          "label": "Difference",
+          "short_label": "Difference",
+          "start": -81838
+        },
+        {
+          "delta": -80748,
+          "end": -80748,
+          "key": "closing",
+          "kind": "total",
+          "label": "2026-01-01〜06-30 純利益",
+          "short_label": "2026-01-01〜06-30",
+          "start": 0
+        }
+      ],
+      "comparison_period": "2025-01-01〜06-30",
+      "currency": "USD",
+      "current_period": "2026-01-01〜06-30",
+      "difference": 1090,
+      "error": null,
+      "id": "exhibit1",
+      "number": 1,
+      "profit_label": "純利益",
+      "revenue_label": "売上高",
+      "source": {
+        "label": "Form S-1 F-8・注記2",
+        "links": [
+          {
+            "label": "Form S-1 F-8・注記2",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-8・注記2](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      },
+      "statement": "PL",
+      "status": "ok",
+      "title": "Exhibit 1: 純利益",
+      "unit": "USD M"
+    },
+    "exhibit2": {
+      "currency": "USD",
+      "error": null,
+      "has_nonzero_difference": false,
+      "id": "exhibit2",
+      "number": 2,
+      "periods": [
+        {
+          "assets": 24661,
+          "assets_label": "資産合計",
+          "difference": 0,
+          "equity": -50505,
+          "is_current": false,
+          "liabilities": 45397,
+          "mezzanine": [
+            {
+              "label": "償還可能転換優先株",
+              "value": 29769
+            }
+          ],
+          "negative_stack_bottom": -50505,
+          "period": "2025-12-31",
+          "positive_stack_top": 75166,
+          "segments": [
+            {
+              "end": 45397,
+              "label": "負債合計",
+              "role": "liabilities",
+              "start": 0,
+              "value": 45397
+            },
+            {
+              "end": 75166,
+              "label": "償還可能転換優先株",
+              "role": "mezzanine",
+              "start": 45397,
+              "value": 29769
+            },
+            {
+              "end": 0,
+              "label": "株主資本",
+              "role": "equity",
+              "start": -50505,
+              "value": -50505
+            }
+          ],
+          "signed_total_claims": 24661
+        },
+        {
+          "assets": 147358,
+          "assets_label": "資産合計",
+          "difference": 0,
+          "equity": -127619,
+          "is_current": true,
+          "liabilities": 117467,
+          "mezzanine": [
+            {
+              "label": "償還可能転換優先株",
+              "value": 157510
+            }
+          ],
+          "negative_stack_bottom": -127619,
+          "period": "2026-06-30",
+          "positive_stack_top": 274977,
+          "segments": [
+            {
+              "end": 117467,
+              "label": "負債合計",
+              "role": "liabilities",
+              "start": 0,
+              "value": 117467
+            },
+            {
+              "end": 274977,
+              "label": "償還可能転換優先株",
+              "role": "mezzanine",
+              "start": 117467,
+              "value": 157510
+            },
+            {
+              "end": 0,
+              "label": "株主資本",
+              "role": "equity",
+              "start": -127619,
+              "value": -127619
+            }
+          ],
+          "signed_total_claims": 147358
+        }
+      ],
+      "source": {
+        "label": "Form S-1 F-6–7",
+        "links": [
+          {
+            "label": "Form S-1 F-6–7",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-6–7](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      },
+      "statement": "BS",
+      "status": "ok",
+      "title": "Exhibit 2: Balance sheet",
+      "unit": "USD M"
+    },
+    "exhibit3": {
+      "comparison": {
+        "bars": [
+          {
+            "delta": 3154,
+            "end": 3154,
+            "key": "opening",
+            "kind": "total",
+            "label": "期首現金等（制限付き現金含む）",
+            "short_label": "期首現金等",
+            "start": 0
+          },
+          {
+            "delta": -1513,
+            "end": 1641,
+            "key": "step_0",
+            "kind": "negative",
+            "label": "営業CF",
+            "role": "operating",
+            "short_label": "営業CF",
+            "start": 3154
+          },
+          {
+            "delta": -49,
+            "end": 1592,
+            "key": "step_1",
+            "kind": "negative",
+            "label": "投資CF",
+            "role": "investing",
+            "short_label": "投資CF",
+            "start": 1641
+          },
+          {
+            "delta": 4749,
+            "end": 6341,
+            "key": "step_2",
+            "kind": "positive",
+            "label": "財務CF",
+            "role": "financing",
+            "short_label": "財務CF",
+            "start": 1592
+          },
+          {
+            "delta": 1,
+            "end": 6342,
+            "key": "difference",
+            "kind": "difference",
+            "label": "Difference",
+            "short_label": "Difference",
+            "start": 6341
+          },
+          {
+            "delta": 6342,
+            "end": 6342,
+            "key": "closing",
+            "kind": "total",
+            "label": "期末現金等（制限付き現金含む）",
+            "short_label": "期末現金等",
+            "start": 0
+          }
+        ],
+        "closing": 6342,
+        "difference": 1,
+        "opening": 3154,
+        "period": "2025-01-01〜06-30"
+      },
+      "currency": "USD",
+      "current": {
+        "bars": [
+          {
+            "delta": 17401,
+            "end": 17401,
+            "key": "opening",
+            "kind": "total",
+            "label": "期首現金等（制限付き現金含む）",
+            "short_label": "期首現金等",
+            "start": 0
+          },
+          {
+            "delta": 3929,
+            "end": 21330,
+            "key": "step_0",
+            "kind": "positive",
+            "label": "営業CF",
+            "role": "operating",
+            "short_label": "営業CF",
+            "start": 17401
+          },
+          {
+            "delta": -17181,
+            "end": 4149,
+            "key": "step_1",
+            "kind": "negative",
+            "label": "投資CF",
+            "role": "investing",
+            "short_label": "投資CF",
+            "start": 21330
+          },
+          {
+            "delta": 110774,
+            "end": 114923,
+            "key": "step_2",
+            "kind": "positive",
+            "label": "財務CF",
+            "role": "financing",
+            "short_label": "財務CF",
+            "start": 4149
+          },
+          {
+            "delta": -5,
+            "end": 114918,
+            "key": "difference",
+            "kind": "difference",
+            "label": "Difference",
+            "short_label": "Difference",
+            "start": 114923
+          },
+          {
+            "delta": 114918,
+            "end": 114918,
+            "key": "closing",
+            "kind": "total",
+            "label": "期末現金等（制限付き現金含む）",
+            "short_label": "期末現金等",
+            "start": 0
+          }
+        ],
+        "closing": 114918,
+        "difference": -5,
+        "opening": 17401,
+        "period": "2026-01-01〜06-30"
+      },
+      "error": null,
+      "id": "exhibit3",
+      "number": 3,
+      "source": {
+        "label": "Form S-1 F-13–14",
+        "links": [
+          {
+            "label": "Form S-1 F-13–14",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-13–14](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      },
+      "statement": "CF",
+      "status": "ok",
+      "title": "Exhibit 3: Cash flow",
+      "unit": "USD M"
+    }
+  },
+  "id": "anthropic-s1-2026",
+  "metadata": {
+    "accounting_standard": "US GAAP",
+    "company": "Anthropic, PBC",
+    "consolidation_scope": "連結",
+    "currency": "USD",
+    "period_label": "2026年H1",
+    "raw": "Anthropic, PBC｜2026年H1｜連結｜US GAAP｜百万ドル（USD M、四捨五入）",
+    "unaudited": true,
+    "unit": "USD M",
+    "unit_label": "百万ドル（USD M、四捨五入）",
+    "valid": true
+  },
+  "schema_version": 1,
+  "source_file": "anthropic-s1-2026.md",
+  "source_sha256": "e99ec47759372f2e0a526514dd25c17c4417c583118312e56c130862670a6f47",
+  "statements": {
+    "BS": {
+      "columns": {
+        "comparison": "2025-12-31",
+        "current": "2026-06-30",
+        "item": "項目"
+      },
+      "heading": "貸借対照表（BS）",
+      "kind": "BS",
+      "periods": {
+        "comparison": {
+          "end": "2025-12-31",
+          "kind": "point",
+          "raw": "2025-12-31",
+          "start": "2025-12-31"
+        },
+        "current": {
+          "end": "2026-06-30",
+          "kind": "point",
+          "raw": "2026-06-30",
+          "start": "2026-06-30"
+        }
+      },
+      "rows": [
+        {
+          "comparison": 24661,
+          "comparison_raw": "24,661",
+          "current": 147358,
+          "current_raw": "147,358",
+          "is_detail": false,
+          "label": "資産合計",
+          "parent_index": null,
+          "raw_label": "資産合計",
+          "role": "assets"
+        },
+        {
+          "comparison": 17388,
+          "comparison_raw": "17,388",
+          "current": 112389,
+          "current_raw": "112,389",
+          "is_detail": true,
+          "label": "うち現金及び現金同等物",
+          "parent_index": 0,
+          "raw_label": "&emsp;うち現金及び現金同等物",
+          "role": "detail"
+        },
+        {
+          "comparison": 45397,
+          "comparison_raw": "45,397",
+          "current": 117467,
+          "current_raw": "117,467",
+          "is_detail": false,
+          "label": "負債合計",
+          "parent_index": null,
+          "raw_label": "負債合計",
+          "role": "liabilities"
+        },
+        {
+          "comparison": 41677,
+          "comparison_raw": "41,677",
+          "current": 108566,
+          "current_raw": "108,566",
+          "is_detail": true,
+          "label": "うち転換社債",
+          "parent_index": 2,
+          "raw_label": "&emsp;うち転換社債",
+          "role": "detail"
+        },
+        {
+          "comparison": 29769,
+          "comparison_raw": "29,769",
+          "current": 157510,
+          "current_raw": "157,510",
+          "is_detail": false,
+          "label": "償還可能転換優先株",
+          "parent_index": null,
+          "raw_label": "償還可能転換優先株",
+          "role": "mezzanine"
+        },
+        {
+          "comparison": -50505,
+          "comparison_raw": "-50,505",
+          "current": -127619,
+          "current_raw": "-127,619",
+          "is_detail": false,
+          "label": "株主資本",
+          "parent_index": null,
+          "raw_label": "株主資本",
+          "role": "equity"
+        }
+      ],
+      "source": {
+        "label": "Form S-1 F-6–7",
+        "links": [
+          {
+            "label": "Form S-1 F-6–7",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-6–7](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      }
+    },
+    "CF": {
+      "columns": {
+        "comparison": "2025-01-01〜06-30",
+        "current": "2026-01-01〜06-30",
+        "item": "項目"
+      },
+      "heading": "キャッシュフロー計算書（CF）",
+      "kind": "CF",
+      "periods": {
+        "comparison": {
+          "end": "2025-06-30",
+          "kind": "range",
+          "raw": "2025-01-01〜06-30",
+          "start": "2025-01-01"
+        },
+        "current": {
+          "end": "2026-06-30",
+          "kind": "range",
+          "raw": "2026-01-01〜06-30",
+          "start": "2026-01-01"
+        }
+      },
+      "rows": [
+        {
+          "comparison": 3154,
+          "comparison_raw": "3,154",
+          "current": 17401,
+          "current_raw": "17,401",
+          "is_detail": false,
+          "label": "期首現金等（制限付き現金含む）",
+          "parent_index": null,
+          "raw_label": "期首現金等（制限付き現金含む）",
+          "role": "opening"
+        },
+        {
+          "comparison": -1513,
+          "comparison_raw": "-1,513",
+          "current": 3929,
+          "current_raw": "+3,929",
+          "is_detail": false,
+          "label": "営業CF",
+          "parent_index": null,
+          "raw_label": "営業CF",
+          "role": "operating"
+        },
+        {
+          "comparison": -49,
+          "comparison_raw": "-49",
+          "current": -17181,
+          "current_raw": "-17,181",
+          "is_detail": false,
+          "label": "投資CF",
+          "parent_index": null,
+          "raw_label": "投資CF",
+          "role": "investing"
+        },
+        {
+          "comparison": 0,
+          "comparison_raw": "0",
+          "current": -16362,
+          "current_raw": "-16,362",
+          "is_detail": true,
+          "label": "うち短期投資純購入（算定値）",
+          "parent_index": 2,
+          "raw_label": "&emsp;うち短期投資純購入（算定値）",
+          "role": "detail"
+        },
+        {
+          "comparison": 4749,
+          "comparison_raw": "+4,749",
+          "current": 110774,
+          "current_raw": "+110,774",
+          "is_detail": false,
+          "label": "財務CF",
+          "parent_index": null,
+          "raw_label": "財務CF",
+          "role": "financing"
+        },
+        {
+          "comparison": 3549,
+          "comparison_raw": "+3,549",
+          "current": 110432,
+          "current_raw": "+110,432",
+          "is_detail": true,
+          "label": "うち優先株発行手取",
+          "parent_index": 4,
+          "raw_label": "&emsp;うち優先株発行手取",
+          "role": "detail"
+        },
+        {
+          "comparison": 6342,
+          "comparison_raw": "6,342",
+          "current": 114918,
+          "current_raw": "114,918",
+          "is_detail": false,
+          "label": "期末現金等（制限付き現金含む）",
+          "parent_index": null,
+          "raw_label": "期末現金等（制限付き現金含む）",
+          "role": "closing"
+        }
+      ],
+      "source": {
+        "label": "Form S-1 F-13–14",
+        "links": [
+          {
+            "label": "Form S-1 F-13–14",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-13–14](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      }
+    },
+    "PL": {
+      "columns": {
+        "comparison": "2025-01-01〜06-30",
+        "current": "2026-01-01〜06-30",
+        "item": "項目"
+      },
+      "heading": "損益計算書（PL）",
+      "kind": "PL",
+      "periods": {
+        "comparison": {
+          "end": "2025-06-30",
+          "kind": "range",
+          "raw": "2025-01-01〜06-30",
+          "start": "2025-01-01"
+        },
+        "current": {
+          "end": "2026-06-30",
+          "kind": "range",
+          "raw": "2026-01-01〜06-30",
+          "start": "2026-01-01"
+        }
+      },
+      "rows": [
+        {
+          "comparison": 1163,
+          "comparison_raw": "1,163",
+          "current": 16286,
+          "current_raw": "16,286",
+          "is_detail": false,
+          "label": "売上高",
+          "parent_index": null,
+          "raw_label": "売上高",
+          "role": "revenue"
+        },
+        {
+          "comparison": -3298,
+          "comparison_raw": "-3,298",
+          "current": -16979,
+          "current_raw": "-16,979",
+          "is_detail": false,
+          "label": "営業費用",
+          "parent_index": null,
+          "raw_label": "営業費用",
+          "role": "component"
+        },
+        {
+          "comparison": -2334,
+          "comparison_raw": "-2,334",
+          "current": -8945,
+          "current_raw": "-8,945",
+          "is_detail": true,
+          "label": "うち計算資源・インフラ費",
+          "parent_index": 1,
+          "raw_label": "&emsp;うち計算資源・インフラ費",
+          "role": "detail"
+        },
+        {
+          "comparison": -2135,
+          "comparison_raw": "-2,135",
+          "current": -693,
+          "current_raw": "-693",
+          "is_detail": false,
+          "label": "営業利益",
+          "parent_index": null,
+          "raw_label": "営業利益",
+          "role": "subtotal"
+        },
+        {
+          "comparison": -10942,
+          "comparison_raw": "-10,942",
+          "current": -72388,
+          "current_raw": "-72,388",
+          "is_detail": false,
+          "label": "金融商品公正価値変動損益",
+          "parent_index": null,
+          "raw_label": "金融商品公正価値変動損益",
+          "role": "component"
+        },
+        {
+          "comparison": 0,
+          "comparison_raw": "0",
+          "current": -8757,
+          "current_raw": "-8,757",
+          "is_detail": false,
+          "label": "その他損益（純額）",
+          "parent_index": null,
+          "raw_label": "その他損益（純額）",
+          "role": "component"
+        },
+        {
+          "comparison": -12969,
+          "comparison_raw": "-12,969",
+          "current": -80748,
+          "current_raw": "-80,748",
+          "is_detail": false,
+          "label": "純利益",
+          "parent_index": null,
+          "raw_label": "純利益",
+          "role": "profit"
+        }
+      ],
+      "source": {
+        "label": "Form S-1 F-8・注記2",
+        "links": [
+          {
+            "label": "Form S-1 F-8・注記2",
+            "raw_href": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+          }
+        ],
+        "raw": "[Form S-1 F-8・注記2](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
+      }
+    }
+  },
+  "summary": [
+    {
+      "links": [
+        {
+          "label": "詳細ワークブック",
+          "raw_href": "anthropic_s1_financial_statements_2026.xlsx",
+          "url": "https://github.com/KAFKA2306/finAnalist/blob/main/research/financial-statements/anthropic_s1_financial_statements_2026.xlsx"
+        }
+      ],
+      "text": "2026年10月26日提出の当初Form S-1（CIK 2130357）に基づく2026年上半期（未監査）の実績値であり、2026年11月19日提出のForm 424B4（Q3累計）とは対象期間が異なる。2023〜2025年度およびH1の補助明細は[詳細ワークブック](anthropic_s1_financial_statements_2026.xlsx)に収録している。"
+    },
+    {
+      "links": [],
+      "text": "2026年H1の売上高は16,286百万ドル（前年同期比+15,123百万ドル）へ拡大し、営業損失は-693百万ドル（同+1,442百万ドル改善）へ縮小した。一方、転換社債・デリバティブ負債・SAFEの公正価値変動損-72,388百万ドル（同-61,446百万ドル）とその他金融商品関連損を含むその他損益-8,757百万ドルにより、純損失は-80,748百万ドル（同-67,779百万ドル悪化）となった。"
+    },
+    {
+      "links": [],
+      "text": "2026年6月末の資産合計は147,358百万ドル（うち現金及び現金同等物112,389百万ドル）、負債合計は117,467百万ドル（うち転換社債108,566百万ドル）、償還可能転換優先株は157,510百万ドル、株主資本は-127,619百万ドル。営業CFは+3,929百万ドルへ黒字転換（前年同期-1,513百万ドル）し、優先株発行手取+110,432百万ドルを含む財務CF+110,774百万ドルにより期末現金等（制限付き現金含む）は114,918百万ドルとなった。"
+    }
+  ],
+  "title": "Anthropic, PBC — 財務3表（Form S-1・2026年H1）"
+}

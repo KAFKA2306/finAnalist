@@ -9,10 +9,14 @@ Consumer AIの**利用・能力**と、frontier AI providersの**ARR / revenue r
 
 - Consumer AI dashboard: https://kafka2306.github.io/finAnalist/
 - AI Economics dashboard: https://kafka2306.github.io/finAnalist/economics.html
+- Financial Statements & Exhibits 1–3: https://kafka2306.github.io/finAnalist/statements.html
 
-## Anthropic S-1 financial statements
+## Anthropic SEC financial statements
 
-The October 26, 2026 [Anthropic SEC Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) provides actual revenue, operating results, balance-sheet and cash-flow data. See the [Japanese-oriented financial statement workbook and concise filing summary](research/financial-statements/anthropic-s1-2026.md). The revenue actuals are recorded separately from ARR and revenue run-rate observations; 2026 H1 is unaudited.
+- [Anthropic SEC Form 424B4 (2026 Q3 YTD / 9M, filed 2026-11-19)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) — [canonical 3-statement Markdown](research/financial-statements/anthropic-424b4-2026.md)
+- [Anthropic SEC Form S-1 (2026 H1, filed 2026-10-26)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) — [canonical 3-statement Markdown & workbook link](research/financial-statements/anthropic-s1-2026.md)
+
+The Form 424B4 and Form S-1 reported actuals cover distinct periods and are recorded separately from ARR and revenue run-rate observations; interim periods are unaudited. `research/build_fin_exhibits.py` deterministically builds Exhibit 1–3 JSON projections (`api/v1/financial-statements/`) from `<!-- fin:role=... -->` Markdown tables with zero LLM calls.
 
 ## Canonical APIs
 

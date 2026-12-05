@@ -1,43 +1,50 @@
-# Anthropic S-1: financial statements (filed 2026-10-26)
+# Anthropic, PBC — 財務3表（Form S-1・2026年H1）
 
-Source: [Anthropic, PBC, SEC Form S-1](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm), filed October 26, 2026, CIK 2130357. The registration statement is not yet effective. These are *reported actuals* from the filing, distinct from ARR, run-rate revenue, and third-party estimates.
+Anthropic, PBC｜2026年H1｜連結｜US GAAP｜百万ドル（USD M、四捨五入）
 
-The [Excel workbook](anthropic_s1_financial_statements_2026.xlsx) contains the detailed income statement, balance sheet, cash-flow summary, and reconciliation formulas. The interim periods are unaudited. All figures below are **USD millions**; parentheses indicate losses/outflows.
+2026年10月26日提出の当初Form S-1（CIK 2130357）に基づく2026年上半期（未監査）の実績値であり、2026年11月19日提出のForm 424B4（Q3累計）とは対象期間が異なる。2023〜2025年度およびH1の補助明細は[詳細ワークブック](anthropic_s1_financial_statements_2026.xlsx)に収録している。
 
-## Income statement
+2026年H1の売上高は16,286百万ドル（前年同期比+15,123百万ドル）へ拡大し、営業損失は-693百万ドル（同+1,442百万ドル改善）へ縮小した。一方、転換社債・デリバティブ負債・SAFEの公正価値変動損-72,388百万ドル（同-61,446百万ドル）とその他金融商品関連損を含むその他損益-8,757百万ドルにより、純損失は-80,748百万ドル（同-67,779百万ドル悪化）となった。
 
-| Metric | 2023 FY | 2024 FY | 2025 FY | 2025 H1 | 2026 H1 |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Revenue | 41 | 386 | 4,585 | 1,163 | 16,286 |
-| Operating loss | (551) | (2,980) | (8,060) | (2,135) | (693) |
-| Net loss | (1,531) | (8,309) | (41,965) | (12,969) | (80,748) |
-| Change in fair value of convertible notes, derivative liabilities and SAFEs | (1,045) | (5,434) | (34,308) | (10,942) | (72,388) |
+2026年6月末の資産合計は147,358百万ドル（うち現金及び現金同等物112,389百万ドル）、負債合計は117,467百万ドル（うち転換社債108,566百万ドル）、償還可能転換優先株は157,510百万ドル、株主資本は-127,619百万ドル。営業CFは+3,929百万ドルへ黒字転換（前年同期-1,513百万ドル）し、優先株発行手取+110,432百万ドルを含む財務CF+110,774百万ドルにより期末現金等（制限付き現金含む）は114,918百万ドルとなった。
 
-The 2026 H1 net loss is dominated by noncash fair-value remeasurement; it is not a measure of cash consumed during the period.
+### 損益計算書（PL）
 
-## Balance sheet
+| 項目 | 2026-01-01〜06-30 | 2025-01-01〜06-30 |
+| :--- | ---: | ---: |
+| 売上高 <!-- fin:role=revenue --> | 16,286 | 1,163 |
+| 営業費用 <!-- fin:role=component --> | -16,979 | -3,298 |
+| &emsp;うち計算資源・インフラ費 <!-- fin:role=detail --> | -8,945 | -2,334 |
+| 営業利益 <!-- fin:role=subtotal --> | -693 | -2,135 |
+| 金融商品公正価値変動損益 <!-- fin:role=component --> | -72,388 | -10,942 |
+| その他損益（純額） <!-- fin:role=component --> | -8,757 | 0 |
+| 純利益 <!-- fin:role=profit --> | -80,748 | -12,969 |
 
-| Metric | 2025-12-31 | 2026-06-30 |
-| --- | ---: | ---: |
-| Cash and cash equivalents | 17,388 | 112,389 |
-| Short-term investments | 2,889 | 19,262 |
-| Current assets | 23,746 | 137,980 |
-| Total assets | 24,661 | 147,358 |
-| Current liabilities | 2,817 | 7,220 |
-| Convertible notes payable | 41,677 | 108,566 |
-| Total liabilities | 45,397 | 117,467 |
-| Redeemable convertible preferred stock | 29,769 | 157,510 |
-| Stockholders' deficit | (50,505) | (127,619) |
+出典：[Form S-1 F-8・注記2](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)
 
-Redeemable convertible preferred stock is presented separately from both liabilities and permanent stockholders' equity under the filing's accounting presentation.
+### 貸借対照表（BS）
 
-## Cash flows
+| 項目 | 2026-06-30 | 2025-12-31 |
+| :--- | ---: | ---: |
+| 資産合計 <!-- fin:role=assets --> | 147,358 | 24,661 |
+| &emsp;うち現金及び現金同等物 <!-- fin:role=detail --> | 112,389 | 17,388 |
+| 負債合計 <!-- fin:role=liabilities --> | 117,467 | 45,397 |
+| &emsp;うち転換社債 <!-- fin:role=detail --> | 108,566 | 41,677 |
+| 償還可能転換優先株 <!-- fin:role=mezzanine --> | 157,510 | 29,769 |
+| 株主資本 <!-- fin:role=equity --> | -127,619 | -50,505 |
 
-| Metric | 2025 H1 | 2026 H1 |
-| --- | ---: | ---: |
-| Net cash from operating activities | (1,513) | 3,929 |
-| Net cash used in investing activities | (49) | (17,181) |
-| Net cash from financing activities | 4,749 | 110,774 |
-| Net increase in cash, cash equivalents and restricted cash | 3,188 | 97,517 |
+出典：[Form S-1 F-6–7](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)
 
-The cash balance increase was driven by financing proceeds, not solely by operations. The income statement, balance sheet, and cash-flow figures are accounting-period observations and should not be conflated with annualized run-rate metrics in the AI economics API.
+### キャッシュフロー計算書（CF）
+
+| 項目 | 2026-01-01〜06-30 | 2025-01-01〜06-30 |
+| :--- | ---: | ---: |
+| 期首現金等（制限付き現金含む） <!-- fin:role=opening --> | 17,401 | 3,154 |
+| 営業CF <!-- fin:role=operating --> | +3,929 | -1,513 |
+| 投資CF <!-- fin:role=investing --> | -17,181 | -49 |
+| &emsp;うち短期投資純購入（算定値） <!-- fin:role=detail --> | -16,362 | 0 |
+| 財務CF <!-- fin:role=financing --> | +110,774 | +4,749 |
+| &emsp;うち優先株発行手取 <!-- fin:role=detail --> | +110,432 | +3,549 |
+| 期末現金等（制限付き現金含む） <!-- fin:role=closing --> | 114,918 | 6,342 |
+
+出典：[Form S-1 F-13–14](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm)
