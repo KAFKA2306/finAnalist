@@ -2,7 +2,7 @@
   "files": {
     "changes.json": {
       "bytes": 404,
-      "sha256": "30561f3456635f3dae5c4d07a7cc5b23820fd1b2311868436633993b0a9a2a5d"
+      "sha256": "71739d46c639858604e5e76e6d15caaafac9ea02e9de65f44170c017441c940f"
     },
     "comparison.json": {
       "bytes": 3860,
@@ -10,19 +10,19 @@
     },
     "features.json": {
       "bytes": 7067,
-      "sha256": "d7e3bfbcaf21f2d5e7a420d5f989237c48c73a215666dbf96d6723ac7c5d5303"
+      "sha256": "eb7fbb4a23246da1d1563ce1a1d638963b9e927edff1e81af6616f6793e41344"
     },
     "index.json": {
       "bytes": 277,
-      "sha256": "10d22bfc89e9777b2e50ff5df16230c2ca0a918d5217e34794db3b7c0d424748"
+      "sha256": "6d4ffa405fc640bce2e9c1d40d4af4c3ff21254ac3d63f8216a0ce52836f9efb"
     },
     "metrics.json": {
       "bytes": 8237,
-      "sha256": "758e9a66a166b1da0aa8f7f107526795be29a9d267cd15656e1536fae89e423e"
+      "sha256": "9b41e931813be3d99a92f9f85f1ca9114d9aab1f1d46532b67c53ad92eb4a26f"
     },
     "openai-signals.json": {
       "bytes": 9293,
-      "sha256": "3ee5baa9d129f465ec35a14b2d14644536f6e250ed369fa7c07e89436b196fa3"
+      "sha256": "d02ad81f54aa2117e99660980c35a734c661a3b6249110976187df0c0145c958"
     }
   },
   "openai_signals_bundle": {
@@ -32,196 +32,196 @@
     "url": "https://cdn.openai.com/signals/data-download-csv.zip"
   },
   "primary_source_count": 21,
-  "retrieved_at": "2026-12-09T00:03:21.419851+00:00",
+  "retrieved_at": "2026-12-10T04:06:07.467028+00:00",
   "schema_version": 2,
   "sources": [
     {
-      "bytes": 496965,
+      "bytes": 496861,
       "claim_count": 1,
       "claim_sha256": "de4619365c613a57885d535aeccae82e20d18c2c5ba488437336650154454587",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "87dcac593d4436b4c8efbbebb6acaf36d4ac540b46a51df774831b29a266802c",
+      "sha256": "fd621f1d51233cc225531b0961cc233d9910e08f3e3cde6cd6b2539da812a0ff",
       "url": "https://about.fb.com/news/2024/07/meta-ai-is-now-multilingual-more-creative-and-smarter/"
     },
     {
-      "bytes": 448642,
+      "bytes": 448538,
       "claim_count": 3,
       "claim_sha256": "d2bad4d1b5bfbb63638ef308ddc1d451fcced075f90736278a737ed92b6ab266",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "42122f1a892bb71788cb9072421f37e834dcd2e705b34e2dd93dd81bbf1cdb12",
+      "sha256": "ae2ba9ddcfb8e1f66499d21aa9191f3991f53fdd0fd2360f3f4c0e485624ed3b",
       "url": "https://about.fb.com/news/2024/09/metas-ai-product-news-connect/"
     },
     {
-      "bytes": 582634,
+      "bytes": 582530,
       "claim_count": 1,
       "claim_sha256": "f41fbbf2a8d5016602a2c2c0f1ceead22882130145b2d88db6ff48d431ca939f",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "8c790a112453a1c00178a69f8602ac65afd41540dcc0b598a8c434b2783bf8bc",
+      "sha256": "8acc494c836f53e149c4041fcd4145c7a4da69b0362ff8f52f9394c51a9db127",
       "url": "https://about.fb.com/news/2024/12/our-year-in-review-metas-2024-highlights/"
     },
     {
-      "bytes": 333536,
+      "bytes": 333432,
       "claim_count": 2,
       "claim_sha256": "abf3bfb93e7f6315c876c410dacebe990a009cd0e9263c5075f03d876fbd30f1",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "090a4f06e516d2f4c2ddd0c56870bfda23c4c87a07fb2d63059d9e0a2a46a9a8",
+      "sha256": "f7b5ce58ec44f04bf68375d920f1b7d391cb29684205e756d548dd7f0c4903c7",
       "url": "https://about.fb.com/news/2025/03/europe-meet-your-newest-assistant-meta-ai/"
     },
     {
-      "bytes": 470181,
+      "bytes": 470077,
       "claim_count": 1,
       "claim_sha256": "26af185024efaa2752a480f71545b65bc61b90d25571e2a0f9cb8718ede6a96e",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "1c07042e5972bb0e91fd8ab2b651c1aa7d8e8d9cc88b50044da9297c4db4a43f",
+      "sha256": "d214caad562ab0bd22c7f2504a45c4dcd4c727a445d35c0dfb6d87e289b02a90",
       "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/"
     },
     {
-      "bytes": 398608,
+      "bytes": 398504,
       "claim_count": 1,
       "claim_sha256": "5fb7bab5c48928110ba217808ebfec7a0a24dde1080d01346a6f9c6ca88f2da7",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "0ff2baed60385e9a31eab0d1e048d550a6bd3e852ebc9e17e58d91063083d24b",
+      "sha256": "ca4fb290fe740764295aede3854fcf8c047eaa0bf9bffcec83d97d04455302f1",
       "url": "https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/"
     },
     {
-      "bytes": 538936,
+      "bytes": 538832,
       "claim_count": 1,
       "claim_sha256": "77c10d2f29e9a33a564f44a95c2aef492c869638f71558a14e220be2e8c81945",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "234e4c1ac01e89a80d2ca0adab89a4ed4bff1a55b12afa7563df6a2cfe20ec7e",
+      "sha256": "e428586c7c05c81c74a405e6636f8cece1cca3e8915dfa9bb309604b7b9715b6",
       "url": "https://about.fb.com/news/2026/07/meta-ai-muse-spark-doesnt-just-think-it-acts/"
     },
     {
-      "bytes": 435863,
+      "bytes": 435832,
       "claim_count": 1,
       "claim_sha256": "8bc227a6dbc12f42f3c6963c1907f552b94ab5a07ba34c3e87a7de716fb97572",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "23c97025a406302f8618de798c628e4284a846d2864cea37b6322209bcf0466e",
+      "sha256": "730c79b9a7cc0e4b2a85128d168c811bc08faf943180b9d66f81752dd07ef058",
       "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2025/"
     },
     {
-      "bytes": 430001,
+      "bytes": 429947,
       "claim_count": 1,
       "claim_sha256": "ea4d00456680ad273c0f33e3fdc18d88fe1b45cb2c0d03d805c0c3df251c53a0",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "8a2c20e63c2bdd521696f4b8c6578f4584b54f099a14f4c7453dbe61ae39a71d",
+      "sha256": "dcc767c2d8f61eaf10c5a786bfc6889e6ad63f7a3de1cc172456dec2785e2616",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-search/"
     },
     {
-      "bytes": 438575,
+      "bytes": 438345,
       "claim_count": 2,
       "claim_sha256": "4e0ac337124b74fdf49e68de3863d6b3fd1e74a0cbd4287edc89a2d8a80997e8",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "4e8e4a5b3d711920fc71de120e400cf8b5574220f895df7613ab6d58941a2b40",
+      "sha256": "5620e179f5fe7ae8725ccc75a25fd2574f295c9608dd038dbe448b9e27c9cfee",
       "url": "https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/"
     },
     {
-      "bytes": 430928,
+      "bytes": 430874,
       "claim_count": 1,
       "claim_sha256": "492a67aa98ac7bcb9d9ed13277eaeda3ffc64b71ef33996c06a57dab67d4cff5",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "b310c14233b3b923e6e6e4942d35e4752c7df448b2a9fa63b1e3186051dc5c30",
+      "sha256": "c217baa055ad545d594ef23aa7778458c29b832a77bcf2160f0801586a9472df",
       "url": "https://blog.google/products-and-platforms/products/search/ai-overviews-search-october-2024/"
     },
     {
-      "bytes": 445091,
+      "bytes": 444861,
       "claim_count": 1,
       "claim_sha256": "ef2cc971016ca5bab0501e7561d5761920bcdd332b7a9ccad9f51bd1172c9e44",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "66738bfee49285fd77fb1ce90404c5560b9520bbbe1dc90970001d2bd2f8541b",
+      "sha256": "aec4790ed7675c9668d7a6d2dce0f37765cc86f6a2fbda876e57d8770e219b42",
       "url": "https://blog.google/products-and-platforms/products/search/connected-apps/"
     },
     {
-      "bytes": 455170,
+      "bytes": 454829,
       "claim_count": 2,
       "claim_sha256": "af8c4c46561ca24fc5523c8094b9837e4422952587c43c6d31bcb6fad9b40142",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "6b33a9004d2b072df8886b9c7e1342adb382b1af40d435fbc7e5a61599d57fd6",
+      "sha256": "d1bd7532adb0f31572ad1f61d45471c2c00da05bd2a8e53cc01a4db88b13efaf",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/"
     },
     {
-      "bytes": 426542,
+      "bytes": 426488,
       "claim_count": 1,
       "claim_sha256": "647a507d7f40300e00d60639a5dd66a74f718d09c538eb1087126a4715ff0eca",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "1c1932e3c40cc434eea1bb9e1cb27c589d9a1cdc4073a5a368a399b21d4b5152",
+      "sha256": "58b4ee7126627f97276624fef37f37447dd4bef9cc1c7f38a730eab9e28dd59c",
       "url": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/"
     },
     {
-      "bytes": 399514,
+      "bytes": 404624,
       "claim_count": 2,
       "claim_sha256": "544d0ef6c33bd54d2be0f9dc145590dc8e29a562b59ed34e4cde44d2d272d8df",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "7a5460926244d9046f4d3d32ebffb4ee4b72db537ab46011a53167c727e62e61",
+      "sha256": "dc11a342ce6ec5f620e959e321b11511833a891845b98caba9ed7329c4dbb8e8",
       "url": "https://openai.com/index/buy-it-in-chatgpt/"
     },
     {
-      "bytes": 412956,
+      "bytes": 417999,
       "claim_count": 2,
       "claim_sha256": "cefe343f9ebe7950caa87a9e6ad421dfd322880ca9f29a42bfb874a74db4e9f5",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "4a08c8ab923eefc708c21008fc491710764f162b67eaa4e97691f53f5401bfe6",
+      "sha256": "2c926a75bb91e2dc47b1ec1253662d3c99c2df43e7a18bd93dd6e3e233d3d4ac",
       "url": "https://openai.com/index/image-generation-api/"
     },
     {
-      "bytes": 979151,
+      "bytes": 984591,
       "claim_count": 1,
       "claim_sha256": "11bf1e093e1c2ddbf521786308e0f0fdd347a604ea4bf648976a65bf4d776d02",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "44871c24825708c4baaaf4ba529fba69131b77cd055dd651e8885613df09936a",
+      "sha256": "b83f6784a61f6d72117241ca19f77d010fc6935cb0d01854bad9e2ea8ef0dfad",
       "url": "https://openai.com/index/introducing-4o-image-generation/"
     },
     {
-      "bytes": 332389,
+      "bytes": 337059,
       "claim_count": 1,
       "claim_sha256": "9e2db568fbfd49f539bbb713c5e1643dfca8dfdea5ae0459d2b6fab1a650a3f7",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "b64efe21b74e6cd2a2c86c689cad59bd616c2c37749871cc18adf8180115d179",
+      "sha256": "3c4b93798f59a2604104e1b410b1add61152ed8283474d3ea16e2c7ddf0692c1",
       "url": "https://openai.com/index/openai-and-the-csu-system/"
     },
     {
-      "bytes": 308986,
+      "bytes": 313682,
       "claim_count": 1,
       "claim_sha256": "90ef09523a0d84edf37c140bc0385f33bb5e6ca8fb2155b7e4df2043110d51f3",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "3a957c1940fe281134412419668bf9241c1853adfc01fa20e057d80762b0f4e2",
+      "sha256": "277c8ed38a01ca87638e6282b299c97521840124ad0b5819f7a05220df51eaab",
       "url": "https://openai.com/index/scale-the-benefits-of-ai/"
     },
     {
-      "bytes": 381482,
+      "bytes": 381796,
       "claim_count": 2,
       "claim_sha256": "b8fbc26634a7ff0a4e40c00cec7425812c378714fc805913d6efe1ffab9bda63",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "98df6ce128b1b9a1c925d14041795962e4d8c48348211c21c915757ffadaeb34",
+      "sha256": "c622a6b333b09269b7d9e596b971d1479abaec0a6bdf9158ff4721a84f587441",
       "url": "https://openai.com/index/scaling-ai-for-everyone/"
     },
     {
-      "bytes": 1326291,
+      "bytes": 1331041,
       "claim_count": 2,
       "claim_sha256": "4043ab39c20d6e72375fd73f882d71fa6d5f04551310425de5d82d3bb6241e3a",
       "http_status": 200,
       "retrieval_status": "ok",
-      "sha256": "2cf26a368dd506117a3c6ac14a25d1e17ffcf9124695f1497894ad013b57ea9d",
+      "sha256": "91c14f0089f94dbdd53a1f784f626b4178dce847fdc74cba21a2988c73b44fbd",
       "url": "https://openai.com/products/release-notes/"
     }
   ]
