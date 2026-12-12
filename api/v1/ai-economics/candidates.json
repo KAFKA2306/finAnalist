@@ -105,11 +105,19 @@
       "url": "https://www.anthropic.com/news/ipo-close"
     },
     {
+      "candidate_id": "05765f0f6cf41aea757cb1518dee55d7353cb080a4f283d6b9358493fe7bca99",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "Anthropic News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
       "candidate_id": "ddd8107ffa7be1760610875c0fc6963459eb4808de69d5a50471ce8bd80ce010",
       "matched_by": "html_link_keyword",
       "published_at": null,
       "source_name": "Anthropic News",
-      "title": "Investing in the public benefit We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
+      "title": "We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.",
       "url": "https://www.anthropic.com/news/public-benefit-fund"
     },
     {
@@ -125,7 +133,7 @@
       "matched_by": "html_link_keyword",
       "published_at": null,
       "source_name": "Anthropic News",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
       "url": "https://www.anthropic.com/news/s1-sec"
     },
     {
@@ -143,6 +151,14 @@
       "source_name": "Anthropic News",
       "title": "Aug 4, 2026 Announcements Mariano-Florentino (Tino) Cuéllar to join Anthropic as Chief Global Affairs Officer",
       "url": "https://www.anthropic.com/news/tino-cuellar"
+    },
+    {
+      "candidate_id": "0f6ee4519235c115e04c57984a27871b6610ee18194ffe241385f8cebf55c1f9",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "Anthropic News",
+      "title": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
     },
     {
       "candidate_id": "38b6f7a8ccf66359c62047709383ee904c26a73b42943b7986a4e28561b805af",
@@ -201,12 +217,36 @@
       "url": "https://openai.com/index/introducing-shirudo/"
     },
     {
+      "candidate_id": "4ebdd6da9143a05159a815a8613a9b9148c846b39c811883da51cb42c7d4d002",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
       "candidate_id": "dcfd56a62e6ca180d1b5994a895121f3526fbb898bdf5414f617a5fcc21c2859",
       "matched_by": "html_link_keyword",
       "published_at": null,
       "source_name": "OpenAI News",
       "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT Company Nov 18, 2026",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/"
+    },
+    {
+      "candidate_id": "0decb9d6cc4d9a3b00fea04d80a6b2f02e66b654b844331029e535a46e647637",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    },
+    {
+      "candidate_id": "b79ac824d67285b1a9651ace26ace4a1bc8d41af3522f86cb7d76a5c79d1173d",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+      "url": "https://openai.com/index/millennium-expands-openai-access/"
     },
     {
       "candidate_id": "e72a953e232a24ddc8702beb78274a87f1b3423e345243e2f3356ab86c6d6228",
@@ -231,6 +271,14 @@
       "source_name": "OpenAI News",
       "title": "OpenAI Status (opens in a new window)",
       "url": "https://status.openai.com"
+    },
+    {
+      "candidate_id": "0df0b7ab71cb9d4de7cdca412a5ae1546c3a0f3eac9b31320e9126a8cc131560",
+      "matched_by": "rss_keyword",
+      "published_at": "Fri, 04 Dec 2026 05:54:36 GMT",
+      "source_name": "TickerTrends",
+      "title": "TickerTrends Tracked a Slowdown in OpenAI’s ARR Growth",
+      "url": "https://blog.tickertrends.io/p/openai-arr-growth-slowdown"
     },
     {
       "candidate_id": "d4c927af72fc383f9a6bfb978f0233416d94c5dd2ae0af4d5c36a9c42a8da2f1",
@@ -263,6 +311,14 @@
       "source_name": "TickerTrends",
       "title": "TickerTrends Launches Weekly ChatGPT Ads ARR Tracking",
       "url": "https://blog.tickertrends.io/p/chatgpt-ads-arr-weekly-tracking"
+    },
+    {
+      "candidate_id": "6bcb0f125d3d3cf19aa237ee209d66d20eb12c4c65957181962ef5188b2d9d7b",
+      "matched_by": "rss_keyword",
+      "published_at": "Thu, 03 Dec 2026 00:05:07 GMT",
+      "source_name": "TickerTrends",
+      "title": "Databricks Annual Run Rate Tracking",
+      "url": "https://blog.tickertrends.io/p/databricks-annual-run-rate-tracking"
     },
     {
       "candidate_id": "b5000a6955535c8dcfcf8dfdf529f20c78d777d6cce77e92b9fb7a72b94930e8",

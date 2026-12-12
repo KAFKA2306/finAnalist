@@ -1,5 +1,5 @@
 {
-  "candidate_count": 48,
+  "candidate_count": 55,
   "datasets": {
     "candidates": "candidates.json",
     "comparables": "comparables.json",
@@ -10,5 +10,5 @@
   },
   "observation_count": 41,
   "schema_version": 1,
-  "updated_at": "2026-11-28T03:20:27Z"
+  "updated_at": "2026-12-12T11:12:19Z"
 }
