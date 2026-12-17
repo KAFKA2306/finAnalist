@@ -7,7 +7,7 @@
   "schema_version": 1,
   "sources": [
     {
-      "bytes": 143620,
+      "bytes": 143565,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -16,13 +16,13 @@
       ],
       "name": "Anthropic",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "ef14dfa79d4897ce560a0edc9ac2289f218d2aa59e83885e8fdf727f803acd22",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "0512c66835801acb6531074154c13ef96d450ef608d91aad94dec4f6f297fba6",
       "status": "ok",
       "url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone"
     },
     {
-      "bytes": 153699,
+      "bytes": 153644,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -31,13 +31,13 @@
       ],
       "name": "Anthropic",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "ef7582bf17d69ad7ed4fd23224c0de727e507f463869a88b590d35a49cf619ee",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "d0bd9da21b7e44558583d827bc062ddb4f7e5e44ac00c4d70c52e11390602bbd",
       "status": "ok",
       "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
     },
     {
-      "bytes": 139791,
+      "bytes": 139736,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -46,13 +46,13 @@
       ],
       "name": "Anthropic",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "469d90fae622a646eb4df90c4006c0f109d06bcba11f607f3ff241cda51796bb",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "86f77f6dd175591d9c2d8313358cd1ec294c6aff26076a675ec86ff150c8f547",
       "status": "ok",
       "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
     },
     {
-      "bytes": 145048,
+      "bytes": 144993,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -61,13 +61,13 @@
       ],
       "name": "Anthropic",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "a06f57277a050e5db874c7c67e60f9eed8a9eeebdbb42c61162326982e21243e",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "bb45a2f925051462ce83a77b99152360ab7609d74cb8b566350dcb70a783ff11",
       "status": "ok",
       "url": "https://www.anthropic.com/news/series-h"
     },
     {
-      "bytes": 14169622,
+      "bytes": 14169617,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -76,8 +76,8 @@
       ],
       "name": "Anthropic SEC Form S-1",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "cbad67f70f9e1265d7ee330cecdda7956f68f8f029503a40cb16a14ff4f74770",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "c352c6690990148d8a1c4c472fa930e742e1d533e4af4016141b331bfff7efe6",
       "status": "ok",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
     },
@@ -113,7 +113,7 @@
       "url": "https://www.ft.com/content/664249e7-e8d5-4425-b397-ad3ed590b305"
     },
     {
-      "bytes": 400278,
+      "bytes": 416273,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -122,8 +122,8 @@
       ],
       "name": "OpenAI",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "6b9e5be5ee8fa2526be2ba6717bcc6d52838cfa0347734ddd0a1df004742e6fa",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "5c77b31392e712a76962422ed7a5a3f85704fdbf091a84df21c448baf377848b",
       "status": "ok",
       "url": "https://openai.com/ja-JP/index/a-business-that-scales-with-the-value-of-intelligence/"
     },
@@ -368,7 +368,7 @@
       "url": "https://www.ark-invest.com/newsletters"
     },
     {
-      "bytes": 345853,
+      "bytes": 346990,
       "check_live": true,
       "error": null,
       "kind": "html",
@@ -377,13 +377,13 @@
       ],
       "name": "Anthropic News",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "0ffaa25b802b2f4d6ff8e3b4ade7490be92544f193e30e2d99d30b0fbbdabe3b",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "0ee0ddcfc81ce4c2fc54ead6a3e7d23741ccc05f1cba3f9e80ef932f50d6582f",
       "status": "ok",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "bytes": 370553,
+      "bytes": 387272,
       "check_live": true,
       "error": null,
       "kind": "html",
@@ -392,8 +392,8 @@
       ],
       "name": "OpenAI News",
       "required": true,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "e873f53bd0e12a4be2a71fa7fe769ff7585e9f7c7f10df126edf97529f62688a",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "721da4c9bf41b110ee5a1e69eb0f0ac8bd63c29c63760b8bf05b8eb0b8670c83",
       "status": "ok",
       "url": "https://openai.com/news/"
     },
@@ -407,8 +407,8 @@
       ],
       "name": "TickerTrends",
       "required": false,
-      "retrieved_at": "2026-12-16T09:30:53Z",
-      "sha256": "e9f80820a08c0b3ae33a6c86e49635a4d3df934b1b81fd320cc16a7e4afd5a9e",
+      "retrieved_at": "2026-12-17T01:48:14Z",
+      "sha256": "5f27ab30f4d573f4b400ed3ee090028c8d6a834da21b3137f813dc33bbda0e75",
       "status": "ok",
       "url": "https://blog.tickertrends.io/feed"
     }

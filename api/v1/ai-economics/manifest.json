@@ -4,7 +4,7 @@
     "path": "research/data/ai-economics/comparables.json",
     "sha256": "9b0d0d8ec594dfb7aa4d9cfd366a736db98339fa416b40d538bba0ac38a5f943"
   },
-  "content_digest": "41782949cbc5c9733aa1c9b4e74ed7a4c7059529ba5979418d7100b6ba0a6fed",
+  "content_digest": "18f0294f8eef51bb5d333512f8c0772270788fb7263f6d80ea8fe33bdd375aa8",
   "coverage": [
     {
       "classes": [
@@ -151,7 +151,7 @@
     "comparables.json": "a7597fab25970fb0556d7992b845cfed60485166badc5934098e69a3d4f4947e",
     "latest.json": "8f7634b5e33c447f6ace017f812e4369a26d271bc663dbb2294b4957e81e70d8",
     "observations.ndjson": "8e498b8ed45847a6ad9958b4cb18f4077daaaebe3cba471bfa11217c70ee8271",
-    "sources.json": "b4d233240bf119f1ae9ab08f1d59fd5c8ba00db24384042011b0e54d016a69a3"
+    "sources.json": "f619b67a8a3c44268dfd6005670c0db2f36d81e0e211f6326142f2239a9213ef"
   },
   "inventory": {
     "path": "research/data/ai-economics/source_inventory.json",
@@ -164,5 +164,5 @@
     "record_count": 41,
     "sha256": "b671264bded3de2cd1331529a9fe3f171eb79bf8f16c2259ced708516891f131"
   },
-  "updated_at": "2026-12-16T09:30:56Z"
+  "updated_at": "2026-12-17T01:48:17Z"
 }
