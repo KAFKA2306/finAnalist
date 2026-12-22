@@ -89,6 +89,14 @@
       "url": "https://www.anthropic.com/news/claude-frontier-academy"
     },
     {
+      "candidate_id": "ab0bbfbfadd4ae56d635a1fbf1cc7b7e9b75f8d6d30039f4702df67b9b22dacf",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "Anthropic News",
+      "title": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
       "candidate_id": "ae42ffd15870bbd4e2a0999662426a78c0883665c76cf6712ebe77a2006b1bf3",
       "matched_by": "html_link_keyword",
       "published_at": null,
@@ -263,6 +271,14 @@
       "source_name": "OpenAI News",
       "title": "How a researcher uses Codex and ChatGPT to search for new antimicrobial molecules Applied AI Sep 10, 2026",
       "url": "https://openai.com/index/using-codex-chatgpt-to-search-for-new-antimicrobials/"
+    },
+    {
+      "candidate_id": "013e37cd67a36b02acca7ca27b5ef606e59b74b6858aa6320142f05bc0ca7d77",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "Introducing OpenAI Voyager Release Dec 21, 2026",
+      "url": "https://openai.com/index/voyager/"
     },
     {
       "candidate_id": "441472bd9c2ef3e5fbe54bc11106a65e608a02683a342c7e26ad0cee938d8bd9",
