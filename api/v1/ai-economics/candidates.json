@@ -257,6 +257,22 @@
       "url": "https://openai.com/index/millennium-expands-openai-access/"
     },
     {
+      "candidate_id": "861f9fb98e161a375c7fb70ae0fbadd4878e96c997bf88b6fa18ff50a9da2057",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026",
+      "url": "https://openai.com/index/openai-safety-cases-update/"
+    },
+    {
+      "candidate_id": "61369204a9c5afa02dbe1e01dd44a0a34e84ea3b2e4394e2eb64cf8cf5542af3",
+      "matched_by": "html_link_keyword",
+      "published_at": null,
+      "source_name": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada Company Dec 22, 2026",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/"
+    },
+    {
       "candidate_id": "e72a953e232a24ddc8702beb78274a87f1b3423e345243e2f3356ab86c6d6228",
       "matched_by": "html_link_keyword",
       "published_at": null,
