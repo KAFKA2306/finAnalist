@@ -18,6 +18,8 @@ Consumer AIの**利用・能力**と、frontier AI providersの**ARR / revenue r
 
 The Form 424B4 and Form S-1 reported actuals cover distinct periods and are recorded separately from ARR and revenue run-rate observations; interim periods are unaudited. `research/build_fin_exhibits.py` deterministically builds Exhibit 1–3 JSON projections (`api/v1/financial-statements/`) from `<!-- fin:role=... -->` Markdown tables with zero LLM calls.
 
+The finBI financial-statements viewer (paste-in Markdown rendered in the browser, https://kafka2306.github.io/finBI/statements.html) was consolidated into this repository and is retired. Its role vocabulary (PL / BS / CF) is the same as `research/build_fin_exhibits.py`, which remains the only Exhibit builder; the browser-side copy of that logic is not carried over. Add new statements as `research/financial-statements/*.md` and view them on the [Financial Statements](https://kafka2306.github.io/finAnalist/statements.html) page.
+
 ## Canonical APIs
 
 ### Consumer AI
