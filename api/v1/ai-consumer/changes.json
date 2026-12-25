@@ -1,8 +1,8 @@
 {
-  "compared_to_retrieved_at": "2026-12-23T19:34:09.388448+00:00",
+  "compared_to_retrieved_at": "2026-12-24T19:29:50.341781+00:00",
   "feature_changes": [],
   "metric_changes": [],
-  "retrieved_at": "2026-12-24T19:29:50.341781+00:00",
+  "retrieved_at": "2026-12-25T19:17:45.833861+00:00",
   "rule": "Only semantic canonical claim differences count as changes. Retrieval timestamps and raw source-page hash changes are verification evidence, not product changes.",
   "schema_version": 1,
   "status": "no_verified_change"
