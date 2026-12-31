@@ -67,7 +67,7 @@
       "url": "https://www.anthropic.com/news/series-h"
     },
     {
-      "bytes": 14169621,
+      "bytes": 14169615,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -76,8 +76,8 @@
       ],
       "name": "Anthropic SEC Form S-1",
       "required": true,
-      "retrieved_at": "2026-12-30T01:54:01Z",
-      "sha256": "b49cd156312fbf44a2cb3151f603c99fa4d7af00fc072322c654ffdb8a926b39",
+      "retrieved_at": "2026-12-31T01:44:54Z",
+      "sha256": "cf21ea87c9caa5a3678ad99f8596738bef8b987e218a514b960d98e2792f31ff",
       "status": "ok",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm"
     },
@@ -113,7 +113,7 @@
       "url": "https://www.ft.com/content/664249e7-e8d5-4425-b397-ad3ed590b305"
     },
     {
-      "bytes": 391250,
+      "bytes": 391237,
       "check_live": true,
       "error": null,
       "kind": "evidence",
@@ -122,8 +122,8 @@
       ],
       "name": "OpenAI",
       "required": true,
-      "retrieved_at": "2026-12-30T01:54:01Z",
-      "sha256": "cabc49813fe850ad44f43e92f4c9b38fdf55e48f723be995442a03f6d840a716",
+      "retrieved_at": "2026-12-31T01:44:54Z",
+      "sha256": "c1b78c22d06d73831c8b3907a8252bf1191f227d87553b151aed28cc9b8e244b",
       "status": "ok",
       "url": "https://openai.com/ja-JP/index/a-business-that-scales-with-the-value-of-intelligence/"
     },
@@ -377,13 +377,13 @@
       ],
       "name": "Anthropic News",
       "required": true,
-      "retrieved_at": "2026-12-30T01:54:01Z",
-      "sha256": "ebc5a105801e002059c14f8702bdb56796c4e97f876688b2fbcea366a02cbb84",
+      "retrieved_at": "2026-12-31T01:44:54Z",
+      "sha256": "f2cb4c1afe369632774d4c83e6efeef66d425e2964e838ba71cd8024ab4aed7b",
       "status": "ok",
       "url": "https://www.anthropic.com/news"
     },
     {
-      "bytes": 361146,
+      "bytes": 360971,
       "check_live": true,
       "error": null,
       "kind": "html",
@@ -392,8 +392,8 @@
       ],
       "name": "OpenAI News",
       "required": true,
-      "retrieved_at": "2026-12-30T01:54:01Z",
-      "sha256": "cfc5e5d785d23ea3c159a336716ab299cfcd58510c68a3ab45819744de9dc92c",
+      "retrieved_at": "2026-12-31T01:44:54Z",
+      "sha256": "75b766b99b14cfd32719f82f6544c2513ac01de08fa20d0b21a0a77cbddbfb53",
       "status": "ok",
       "url": "https://openai.com/news/"
     },
@@ -407,8 +407,8 @@
       ],
       "name": "TickerTrends",
       "required": false,
-      "retrieved_at": "2026-12-30T01:54:01Z",
-      "sha256": "2e03c2aac79f473933171b9c6b39ac8042ebefe9c7a4515039ea997db9a87df2",
+      "retrieved_at": "2026-12-31T01:44:54Z",
+      "sha256": "6dd95d65bc0af382cce4b12e7d98df0af906bd1b75d58788cc469d9d5ba2117b",
       "status": "ok",
       "url": "https://blog.tickertrends.io/feed"
     }
